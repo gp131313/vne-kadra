@@ -87,6 +87,12 @@ th{color:var(--acc);font-size:11px;text-transform:uppercase;letter-spacing:.08em
     <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">Свой транспорт</h2>
     <p class="mut" style="margin:0">Фургон 5 т с брендингом: «Мы создаём события» — техника едет на площадку с монтажной бригадой.</p></div>
   </div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <img src="ad_booth.jpg" alt="Интерактивная стойка «Нажми — устрой шоу»" style="width:100%;display:block">
+    <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">Стойка в ТЦ</h2>
+    <p class="mut" style="margin:0">Красная кнопка, экран с логотипом и вопросом «Чего не хватает этому месту?»: после шоу на экране — QR на эту страницу.</p></div>
+  </div>
+</div>
 </div>
 
 <h2>Ролик</h2>
@@ -96,6 +102,38 @@ th{color:var(--acc);font-size:11px;text-transform:uppercase;letter-spacing:.08em
     Ваш браузер не воспроизводит видео — <a href="ad.mp4">скачать ролик</a>.
   </video>
   <div style="padding:14px 18px 18px"><p class="mut" style="margin:0">10 секунд о полном цикле: договор → монтаж → свет и звук → шоу. «Один договор. Одна бригада.»</p></div>
+</div>
+
+<h2 id="portfolio">Реализованные мероприятия</h2>
+<div class="grid">
+  <div class="card"><h2>Форум «Цифровой транспорт»</h2><p class="mut">2 дня · 1 200 участников</p><p>Свет сцены, звук речи в двух залах, экраны, синхроперевод, рекординг.</p></div>
+  <div class="card"><h2>Открытие торгового центра</h2><p class="mut">Улица · 600 гостей</p><p>Сцена под открытым небом, уличный звук, генераторы, ограждение техники.</p></div>
+  <div class="card"><h2>Корпоратив IT-компании</h2><p class="mut">Один вечер · 400 человек</p><p>Банкетная сцена, DJ-сет, видео-контент на двух экранах, световые акценты.</p></div>
+  <div class="card"><h2>День города</h2><p class="mut">Городская площадь</p><p>Сцена 12 × 8 м, уличный звук, прожекторный свет, дежурство бригады весь день.</p></div>
+  <div class="card"><h2>Презентация автомобиля</h2><p class="mut">Шоурум · пресса</p><p>Световая драматургия, LED-экран, рекординг, звук под спикеров.</p></div>
+  <div class="card"><h2>Благотворительный концерт</h2><p class="mut">Зал · 800 мест</p><p>Звук зала и мониторы на сцене, свет по райдеру артистов, рекординг.</p></div>
+</div>
+
+<h2 id="zayavka">Оставить заявку</h2>
+<div class="card">
+  <p class="mut" style="margin-top:0">Опишите событие — ответим в течение рабочего дня, пришлём вилку сметы и свободные даты.</p>
+  <form onsubmit="const f=this;const t=[f.name.value,f.phone.value,f.kind.value,f.date.value,f.note.value].join(' | ');location.href='mailto:zakaz@vne-kadra.ru?subject='+encodeURIComponent('Заявка на мероприятие')+'&body='+encodeURIComponent(t);return false;" style="display:grid;gap:10px;max-width:520px">
+    <input name="name" required placeholder="Как вас зовут" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#2c3444);background:#12161d;color:inherit">
+    <input name="phone" required placeholder="Телефон или Telegram" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#2c3444);background:#12161d;color:inherit">
+    <select name="kind" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#2c3444);background:#12161d;color:inherit">
+      <option>Конференция или форум</option><option>Выставка</option><option>Городской праздник</option><option>Корпоратив</option><option>Другое</option>
+    </select>
+    <input name="date" type="date" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#2c3444);background:#12161d;color:inherit">
+    <textarea name="note" rows="3" placeholder="Площадка, число гостей, что нужно: свет, звук, видео, сцена" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#2c3444);background:#12161d;color:inherit"></textarea>
+    <button type="submit" style="padding:12px 18px;border-radius:8px;border:0;background:var(--acc,#ffb020);color:#111;font-weight:700;cursor:pointer">Отправить заявку</button>
+  </form>
+</div>
+
+<h2>Соцсети</h2>
+<div class="grid">
+  <div class="card"><h2>Telegram</h2><p class="mut">Канал «За кадром»</p><p>Бэкстейдж монтажа, таймлапсы сборки, разборы сложных площадок.</p></div>
+  <div class="card"><h2>VK</h2><p class="mut">Анонсы и кейсы</p><p>Фото с прошедших событий, свободные даты, акции для площадок.</p></div>
+  <div class="card"><h2>YouTube</h2><p class="mut">Шоурилы</p><p>Минутные ролики с событий: как выглядит свет и звук на деле.</p></div>
 </div>
 
 <h2>Команда</h2>
